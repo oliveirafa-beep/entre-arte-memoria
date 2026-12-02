@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Codificação UTF-8 e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema | Entre Arte &amp; Memórias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>ENTRE ARTE<br>&amp; MEMÓRIAS</h2>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="musica.html">Música</a>
+            <a href="cinema.html">Cinema</a>
+            <a href="novelas.html">Novelas</a>
+            <a href="teatro.html">Teatro</a>
+        </nav>
+
+        <button type="button" id="tema" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <div id="alerta-dinamico" class="alerta-dinamico" role="alert" hidden></div>
+
+    <main>
+
+        <!-- Banner temático de Cinema -->
+        <section class="banner">
+            <div class="texto-banner">
+                <h1>CINEMA</h1>
+                <p>Filmes que contam histórias e despertam emoções.</p>
+            </div>
+        </section>
+
+        <h2 class="titulo">Grandes clássicos brasileiros</h2>
+
+        <!-- Filtro de busca por título ou descrição de filme -->
+        <input type="text" id="pesquisa" placeholder="Pesquisar filme...">
+
+        <!-- Cartões com filmes nacionais -->
+        <section class="cartoes">
+
+            <div class="cartao">
+                <img src="imagens/Cartaz_Bye_Bye_Brasil.png" alt="Bye Bye Brasil">
+                <h3>Bye Bye Brasil</h3>
+                <p>Filme de 1980 que acompanha uma trupe de artistas viajando pelo Brasil.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/o-menino-e-o-mundo-luiz-bernardo-pericc3a1s.jpg" alt="O Menino e o Mundo">
+                <h3>O Menino e o Mundo</h3>
+                <p>Animação brasileira que apresenta o mundo pela visão de uma criança.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/central do brasil.jpg" alt="Central do Brasil">
+                <h3>Central do Brasil</h3>
+                <p>Filme de 1998 sobre a relação entre uma mulher e um menino.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/pixote.jpg" alt="Pixote">
+                <h3>Pixote</h3>
+                <p>Filme de 1980 que retrata a realidade de crianças em situação de vulnerabilidade.</p>
+            </div>
+
+        </section>
+
+        <section class="bloco">
+            <h2>Curiosidade</h2>
+            <p>O cinema brasileiro possui uma longa história, com filmes de diferentes gêneros e temas que representam várias realidades do país.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Entre Arte &amp; Memórias | Cultura que atravessa gerações.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

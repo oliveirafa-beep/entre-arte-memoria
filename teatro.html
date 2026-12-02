@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Codificação UTF-8 e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teatro | Entre Arte &amp; Memórias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>ENTRE ARTE<br>&amp; MEMÓRIAS</h2>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="musica.html">Música</a>
+            <a href="cinema.html">Cinema</a>
+            <a href="novelas.html">Novelas</a>
+            <a href="teatro.html">Teatro</a>
+        </nav>
+
+        <button type="button" id="tema" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <div id="alerta-dinamico" class="alerta-dinamico" role="alert" hidden></div>
+
+    <main>
+
+        <!-- Banner temático de Teatro -->
+        <section class="banner">
+            <div class="texto-banner">
+                <h1>TEATRO</h1>
+                <p>Onde histórias ganham vida no palco.</p>
+            </div>
+        </section>
+
+        <h2 class="titulo">Artistas brasileiros</h2>
+
+        <!-- Filtro de busca de artistas do teatro -->
+        <input type="text" id="pesquisa" placeholder="Pesquisar artista...">
+
+        <!-- Cartões de artistas do teatro brasileiro -->
+        <section class="cartoes">
+
+            <div class="cartao">
+                <img src="imagens/fernanda_montenegro.jpg" alt="Fernanda Montenegro">
+                <h3>Fernanda Montenegro</h3>
+                <p>Atriz brasileira reconhecida por sua trajetória no teatro, cinema e televisão.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/paulo autran.webp" alt="Paulo Autran">
+                <h3>Paulo Autran</h3>
+                <p>Um dos grandes nomes da história do teatro brasileiro.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/Bibi_Ferreira_(Tv_Globo).webp" alt="Bibi Ferreira">
+                <h3>Bibi Ferreira</h3>
+                <p>Atriz, cantora e diretora que marcou a história dos musicais brasileiros.</p>
+            </div>
+
+        </section>
+
+        <section class="bloco">
+            <h2>Um pouco sobre o teatro</h2>
+            <p>O teatro é uma forma de expressão artística em que atores representam histórias diante de um público. Ele permite transmitir sentimentos, ideias e diferentes realidades.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Entre Arte &amp; Memórias | Cultura que atravessa gerações.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

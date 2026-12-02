@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Codificação UTF-8 e ajuste de tela para dispositivos móveis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Música | Entre Arte &amp; Memórias</title>
+    <!-- Conexão com a folha de estilos principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho e navegação entre páginas -->
+    <header>
+        <h2>ENTRE ARTE<br>&amp; MEMÓRIAS</h2>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="musica.html">Música</a>
+            <a href="cinema.html">Cinema</a>
+            <a href="novelas.html">Novelas</a>
+            <a href="teatro.html">Teatro</a>
+        </nav>
+
+        <button type="button" id="tema" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <!-- Faixa de alerta dinâmico -->
+    <div id="alerta-dinamico" class="alerta-dinamico" role="alert" hidden></div>
+
+    <main>
+
+        <!-- Banner temático de Música -->
+        <section class="banner">
+            <div class="texto-banner">
+                <h1>MÚSICA</h1>
+                <p>Canções que marcaram épocas e continuam vivas.</p>
+            </div>
+        </section>
+
+        <h2 class="titulo">Grandes nomes</h2>
+
+        <!-- Campo de busca para filtrar artistas na página -->
+        <input type="text" id="pesquisa" placeholder="Pesquisar cantor ou cantora...">
+
+        <!-- Cartões de artistas da música brasileira -->
+        <section class="cartoes">
+
+            <div class="cartao">
+                <img src="imagens/rita lee.jpg" alt="Rita Lee">
+                <h3>Rita Lee</h3>
+                <p>Cantora e compositora conhecida como uma das grandes figuras do rock brasileiro.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/djavan.jpg" alt="Djavan">
+                <h3>Djavan</h3>
+                <p>Cantor e compositor conhecido por suas músicas e misturas de ritmos.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/gal costa.jpg" alt="Gal Costa">
+                <h3>Gal Costa</h3>
+                <p>Uma das grandes vozes da música popular brasileira.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/caetano.jpg" alt="Caetano Veloso">
+                <h3>Caetano Veloso</h3>
+                <p>Cantor e compositor importante para a história da MPB.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/bethania.jpg" alt="Maria Bethânia">
+                <h3>Maria Bethânia</h3>
+                <p>Artista reconhecida por sua interpretação e presença nos palcos.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/cazuza.jpg" alt="Cazuza">
+                <h3>Cazuza</h3>
+                <p>Cantor e compositor conhecido por suas letras marcantes.</p>
+            </div>
+
+        </section>
+
+        <!-- Bloco informativo complementar -->
+        <section class="bloco">
+            <h2>Curiosidade</h2>
+            <p>A música brasileira reúne diferentes ritmos, estilos e influências. Ela faz parte da história e da identidade cultural do país.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Entre Arte &amp; Memórias | Cultura que atravessa gerações.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

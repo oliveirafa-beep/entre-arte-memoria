@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Define codificação UTF-8 e escala inicial para responsividade em telas móveis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título da página exibido na aba do navegador -->
+    <title>Entre Arte &amp; Memórias</title>
+    <!-- Folha de estilos principal do site -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link público do repositório no GitHub (substitua pelo link real após publicar) -->
+    <!-- GitHub: https://github.com/seu-usuario/entre-arte-e-memorias -->
+</head>
+
+<body>
+
+    <!-- Banner inicial de boas-vindas com botão para fechar -->
+    <div id="aviso" class="aviso">
+        <button type="button" id="fechar-aviso" aria-label="Fechar aviso">×</button>
+        <h1>Entre Arte &amp; Memórias</h1>
+        <p>Seja bem-vindo(a)!</p>
+        <p>Explore músicas, filmes, novelas e teatro.</p>
+    </div>
+
+    <!-- Cabeçalho com marca, navegação entre as 5 páginas e alternador de tema -->
+    <header>
+        <h2>ENTRE ARTE<br>&amp; MEMÓRIAS</h2>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="musica.html">Música</a>
+            <a href="cinema.html">Cinema</a>
+            <a href="novelas.html">Novelas</a>
+            <a href="teatro.html">Teatro</a>
+        </nav>
+
+        <button type="button" id="tema" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <!-- Faixa de alerta dinâmico para avisos, validações e retornos sem usar alert() -->
+    <div id="alerta-dinamico" class="alerta-dinamico" role="alert" hidden></div>
+
+    <main>
+
+        <!-- Banner principal com frase rotativa e botão CTA para abrir modal -->
+        <section class="banner">
+            <div class="texto-banner">
+                <h1>ENTRE ARTE &amp; MEMÓRIAS</h1>
+                <p id="frase-banner">
+                    Um lugar para conhecer histórias e cultura.
+                </p>
+                <div>
+                    <button type="button" id="abrir-modal" class="btn-cta">Guia de Exploração (CTA)</button>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="titulo">Explore nossas histórias</h2>
+
+        <!-- Campo de pesquisa interativa para filtrar cartões -->
+        <input type="text" id="pesquisa" placeholder="Pesquisar no site...">
+
+        <!-- Cartões que levam para as páginas temáticas -->
+        <section class="cartoes">
+            <a class="cartao" href="musica.html">
+                <h3>Música</h3>
+                <p>Conheça grandes nomes da música brasileira.</p>
+            </a>
+
+            <a class="cartao" href="cinema.html">
+                <h3>Cinema</h3>
+                <p>Descubra filmes que marcaram gerações.</p>
+            </a>
+
+            <a class="cartao" href="novelas.html">
+                <h3>Novelas</h3>
+                <p>Relembre histórias da televisão brasileira.</p>
+            </a>
+
+            <a class="cartao" href="teatro.html">
+                <h3>Teatro</h3>
+                <p>Conheça um pouco mais sobre a arte dos palcos.</p>
+            </a>
+        </section>
+
+        <!-- Lista de tarefas com persistência de texto e conclusão no localStorage -->
+        <section class="bloco">
+            <h2>Lista de tarefas</h2>
+            <p>Organize o que você deseja conhecer por aqui. Clique no texto para marcar como concluído.</p>
+
+            <div class="linha">
+                <input type="text" id="nova-tarefa" placeholder="Digite uma tarefa">
+                <button type="button" id="adicionar">Adicionar</button>
+            </div>
+
+            <ul id="lista-tarefas"></ul>
+        </section>
+
+        <!-- Simulador / Assistente interativo de arte e cultura -->
+        <section class="bloco">
+            <h2>Assistente de Arte (Simulador)</h2>
+            <p>Faça uma pergunta sobre música, cinema, novelas ou teatro!</p>
+
+            <div id="conversa">
+                <p class="resposta">
+                    Olá! Posso ajudar com informações sobre música,
+                    cinema, novelas e teatro.
+                </p>
+            </div>
+
+            <div class="linha">
+                <input type="text" id="pergunta" placeholder="Digite sua pergunta...">
+                <button type="button" id="enviar">Enviar</button>
+            </div>
+        </section>
+
+        <!-- Formulário de cadastro -->
+        <section class="formularios-grid">
+            <!-- Formulário 1: Cadastro de Leitor / Visitante -->
+            <form id="form-cadastro" class="bloco form-card" method="POST" novalidate>
+                <input type="hidden" name="tipo_form" value="cadastro">
+                <h2>Formulário 1 — Cadastro</h2>
+                <p>Registre seu interesse cultural para acompanhar o acervo.</p>
+
+                <label for="nome-visitante">Nome *</label>
+                <input type="text" id="nome-visitante" name="nome" placeholder="Seu nome completo">
+
+                <label for="email-visitante">E-mail *</label>
+                <input type="email" id="email-visitante" name="email" placeholder="seuemail@exemplo.com">
+
+                <label for="area-preferida">Área de interesse *</label>
+                <select id="area-preferida" name="area">
+                    <option value="">Selecione...</option>
+                    <option value="Música">Música</option>
+                    <option value="Cinema">Cinema</option>
+                    <option value="Novelas">Novelas</option>
+                    <option value="Teatro">Teatro</option>
+                </select>
+
+                <button type="submit">Enviar Cadastro</button>
+                <div id="retorno-form1" class="retorno-form" hidden></div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Modal interativo acionado pelo botão CTA -->
+    <div id="modal-cta" class="modal-fundo" role="dialog" aria-modal="true" aria-labelledby="titulo-modal" hidden>
+        <div class="modal-janela">
+            <button type="button" id="fechar-modal" class="modal-fechar" aria-label="Fechar janela">×</button>
+            <h3 id="titulo-modal">Entre Arte &amp; Memórias</h3>
+            <p>Navegue pelas abas de Música, Cinema, Novelas e Teatro ou organize sua lista de tarefas na página inicial.</p>
+            <div class="modal-acoes">
+                <a href="cinema.html" class="modal-link">Explorar Cinema</a>
+                <button type="button" id="ok-modal">Entendi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé padrão do site -->
+    <footer>
+        <p>Entre Arte &amp; Memórias | Cultura que atravessa gerações.</p>
+    </footer>
+
+    <!-- Script externo com todas as interações -->
+    <script src="script.js"></script>
+
+    <!-- Garantia direta para o Formulário 1 não recarregar a página -->
+    <script>
+        (function () {
+            const alerta = document.getElementById("alerta-dinamico");
+
+            function avisar(msg, tipo) {
+                if (!alerta) return;
+                alerta.textContent = msg;
+                alerta.className = "alerta-dinamico " + (tipo === "erro" ? "erro" : "sucesso");
+                alerta.hidden = false;
+            }
+
+            function processarCadastro(e) {
+                if (e) {
+                    e.preventDefault();
+                    e.stopImmediatePropagation();
+                }
+
+                const nome = document.getElementById("nome-visitante")?.value.trim() || "";
+                const email = document.getElementById("email-visitante")?.value.trim() || "";
+                const area = document.getElementById("area-preferida")?.value || "";
+                const retorno1 = document.getElementById("retorno-form1");
+                const formCadastro = document.getElementById("form-cadastro");
+
+                if (!nome || !email || !area) {
+                    avisar("Preencha nome, e-mail e área de interesse no Formulário 1.", "erro");
+                    return false;
+                }
+
+                if (!email.includes("@") || !email.includes(".")) {
+                    avisar("Digite um e-mail válido no Formulário 1.", "erro");
+                    return false;
+                }
+
+                const cadastros = JSON.parse(localStorage.getItem("cadastros_arte") || "[]");
+                cadastros.push({ nome, email, area });
+                localStorage.setItem("cadastros_arte", JSON.stringify(cadastros));
+
+                if (retorno1) {
+                    retorno1.hidden = false;
+                    retorno1.textContent = "Cadastro salvo: " + nome + " (" + email + ") — Interesse: " + area + ".";
+                }
+
+                avisar("Formulário 1 enviado com sucesso!", "sucesso");
+                if (formCadastro) formCadastro.reset();
+                return false;
+            }
+
+            const formCadastro = document.getElementById("form-cadastro");
+            if (formCadastro) {
+                formCadastro.addEventListener("submit", processarCadastro, true);
+                const btnCadastro = formCadastro.querySelector('button[type="submit"]');
+                if (btnCadastro) {
+                    btnCadastro.addEventListener("click", processarCadastro, true);
+                }
+            }
+        })();
+    </script>
+
+</body>
+</html>

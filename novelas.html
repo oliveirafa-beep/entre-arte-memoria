@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Codificação UTF-8 e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novelas | Entre Arte &amp; Memórias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>ENTRE ARTE<br>&amp; MEMÓRIAS</h2>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="musica.html">Música</a>
+            <a href="cinema.html">Cinema</a>
+            <a href="novelas.html">Novelas</a>
+            <a href="teatro.html">Teatro</a>
+        </nav>
+
+        <button type="button" id="tema" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <div id="alerta-dinamico" class="alerta-dinamico" role="alert" hidden></div>
+
+    <main>
+
+        <!-- Banner temático de Novelas -->
+        <section class="banner">
+            <div class="texto-banner">
+                <h1>NOVELAS</h1>
+                <p>Histórias que conquistaram o público brasileiro.</p>
+            </div>
+        </section>
+
+        <h2 class="titulo">Novelas marcantes</h2>
+
+        <!-- Filtro de busca de novelas -->
+        <input type="text" id="pesquisa" placeholder="Pesquisar novela...">
+
+        <!-- Cartões com novelas brasileiras -->
+        <section class="cartoes">
+
+            <div class="cartao">
+                <img src="imagens/Vale_Tudo.png" alt="Vale Tudo">
+                <h3>Vale Tudo (1988)</h3>
+                <p>Uma novela que abordou temas como ética, ambição e honestidade.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/A_Favorita.jpg" alt="A Favorita">
+                <h3>A Favorita (2008)</h3>
+                <p>Uma história marcada por mistérios e reviravoltas.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/Roque-santeiro.jpg" alt="Roque Santeiro">
+                <h3>Roque Santeiro (1985)</h3>
+                <p>Uma novela conhecida pelo humor e pela crítica social.</p>
+            </div>
+
+            <div class="cartao">
+                <img src="imagens/pantanal.jpg" alt="Pantanal">
+                <h3>Pantanal (1990)</h3>
+                <p>Uma produção que destacou as paisagens e a cultura do Pantanal.</p>
+            </div>
+
+        </section>
+
+        <section class="bloco">
+            <h2>Você sabia?</h2>
+            <p>As novelas brasileiras são conhecidas em diversos países e fazem parte da história da televisão.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Entre Arte &amp; Memórias | Cultura que atravessa gerações.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
